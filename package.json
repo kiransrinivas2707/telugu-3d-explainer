@@ -1,0 +1,10 @@
+{
+  "name": "telugu-3d-explainer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "New Telugu low-poly 3D explainer channel - HyperFrames + Three.js reels",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
