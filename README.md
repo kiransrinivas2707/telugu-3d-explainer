@@ -7,6 +7,9 @@ Telugu-in-Latin subtitles, small English part labels, one question per reel, reu
 
 **No Ledger Kathalu files or accounts are changed by this repo.**
 
+**Private GitHub repo:** https://github.com/kiransrinivas2707/telugu-3d-explainer
+(the account is `kiransrinivas2707`; sign in on the Mac or use the offline bundle — see `SETUP-MAC.md` §0).
+
 The research was done on the Windows machine (19 Dec 2026). Production moves to the **MacBook M4**
 for render quality. Start here:
 
@@ -36,7 +39,8 @@ for render quality. Start here:
 ## Quick start on the Mac
 
 ```bash
-git clone <repo-url> telugu-3d-explainer
+gh auth login                                   # one-time: GitHub.com -> HTTPS -> Login with a web browser
+gh repo clone kiransrinivas2707/telugu-3d-explainer
 cd telugu-3d-explainer
 cat SETUP-MAC.md          # install tools (Homebrew may be needed first)
 npm install               # three.js

@@ -9,6 +9,45 @@ the `three` package installed in this repo.
 
 ---
 
+## 0. Get this repo onto the Mac
+
+The repo is **private** at https://github.com/kiransrinivas2707/telugu-3d-explainer.
+
+**Option A — GitHub CLI (easiest, no token copying):**
+
+```bash
+brew install gh
+gh auth login        # GitHub.com -> HTTPS -> Yes (authenticate Git) -> Login with a web browser
+gh repo clone kiransrinivas2707/telugu-3d-explainer
+cd telugu-3d-explainer
+```
+
+**Option B — plain git + Personal Access Token (PAT):**
+
+1. Create a fine-grained PAT on GitHub with **read** access to `kiransrinivas2707/telugu-3d-explainer`
+   (or a classic token with `repo` scope).
+2. Then:
+
+```bash
+git clone https://github.com/kiransrinivas2707/telugu-3d-explainer.git
+cd telugu-3d-explainer
+# Username: kiransrinivas2707 · Password: paste the PAT (macOS Keychain can save it)
+```
+
+**Option C — offline bundle (no GitHub login needed):**
+
+On the Windows machine the file is
+`C:\Users\likhil\Documents\business-lekka\telugu-3d-explainer.bundle` (also copied to
+`Downloads\telugu-3d-explainer.bundle`, 7.3 MB). Send it to the Mac via AirDrop/USB/Drive, then:
+
+```bash
+git clone telugu-3d-explainer.bundle telugu-3d-explainer
+cd telugu-3d-explainer
+git remote -v        # empty remote -> add origin later if you want: git remote add origin https://github.com/kiransrinivas2707/telugu-3d-explainer.git
+```
+
+---
+
 ## 1. Homebrew (if not installed)
 
 ```bash
@@ -93,3 +132,4 @@ Then continue with `MAC-HANDOFF.md` §6 — voice A/B samples → 8 s 3D style f
   browser (or use a Personal Access Token as the password). Fine on the user's own Mac.
 - If `npx hyperframes` asks a one-time telemetry/usage consent, that's optional; local renders
   work without an account.
+- `git config --global core.autocrlf input` is recommended on macOS if you edit files on both machines.
