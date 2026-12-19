@@ -1,6 +1,7 @@
 # 001 — Gold rate today (Hook 1)
 
-**Status:** not started. First reel to build on the Mac.
+**Status:** script v1 drafted — `script.md` (58 s core + 34 s cut) and `vo/tts-telugu.txt`. Waiting on
+voice A/B samples and 8 s style frame.
 
 **Brief:** `channel/RETENTION-HOOKS-TOP-3-2026-12-19.md` §3 (cold open, 58 s beat sheet, 34 s cut,
 caption, pinned comment, 3D shot list, fact box).
